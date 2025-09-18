@@ -1,0 +1,54 @@
+*, html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url("/wallpaper\ panda.jfif") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+nav {
+    background-color: rgba(220, 243, 233, 0.499);
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 3rem;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    list-style-type: none;
+} 
+
+nav div img {
+    width: 80px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    color: rgb(49, 43, 34);
+    font-weight: 600;
+    pad: 20px 0;
+    transform: all;
+    transition-duration: 300ms;
+    border-bottom: 1px solid rgba(255, 127, 80, 0);
+}
+
+nav ul li a:hover {
+    color: coral;
+    border-bottom: 1px solid coral;
+}
+
+.heading1 h1 {
+    font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+    color: rgb(242, 236, 229);
+    padding: 5rem;
+    text-align: center;
+}
+
